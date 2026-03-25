@@ -1,0 +1,110 @@
+:root {
+  --bg-color: #0b0f19;
+  --surface-color: #1a2235;
+  --primary-glow: #00f3ff;
+  --accent-neon: #ff007f;
+  --text-main: #e2f1f8;
+  --text-muted: #8a9bb2;
+  --border-neon: rgba(0, 243, 255, 0.3);
+  
+  --astrophage-color: #4ade80; /* Producer */
+  --taumoeba-color: #facc15; /* Primary Consumer */
+  --apex-color: #ef4444; /* Apex Predator */
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  background-image: 
+    linear-gradient(rgba(0, 243, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 243, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.lab-panel {
+  background: var(--surface-color);
+  border: 1px solid var(--border-neon);
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.02), inset 0 0 20px rgba(0, 243, 255, 0.02);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.lab-panel-title {
+  color: var(--primary-glow);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border-neon);
+  padding-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+/* Buttons and Inputs Global Styles */
+button.neon-btn {
+  background: transparent;
+  color: var(--primary-glow);
+  border: 1px solid var(--primary-glow);
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+button.neon-btn:hover {
+  background: rgba(0, 243, 255, 0.1);
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+button.neon-btn.active {
+  background: var(--primary-glow);
+  color: var(--bg-color);
+  box-shadow: 0 0 15px var(--primary-glow);
+}
+
+input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: var(--primary-glow);
+  cursor: pointer;
+  margin-top: -6px;
+  box-shadow: 0 0 10px var(--primary-glow);
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  cursor: pointer;
+  background: rgba(0, 243, 255, 0.2);
+  border-radius: 2px;
+}
+
+select.neon-select {
+  background: var(--bg-color);
+  color: var(--primary-glow);
+  border: 1px solid var(--border-neon);
+  padding: 0.4rem;
+  border-radius: 4px;
+  outline: none;
+}
